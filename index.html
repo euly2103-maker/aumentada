@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot en realidad aumentada</title>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#111;color:#eee;text-align:center}
+h1{font-size:1.2rem;margin:12px}
+model-viewer{width:100%;height:75vh}
+button{padding:14px 22px;font-size:1rem;border:0;border-radius:24px;position:absolute;bottom:16px;left:50%;transform:translateX(-50%);white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>Robot en realidad aumentada</h1>
+<model-viewer src="robot.glb" alt="Robot saludando" ar ar-modes="webxr scene-viewer quick-look" camera-controls autoplay shadow-intensity="1">
+<button slot="ar-button">Ver en mi espacio</button>
+</model-viewer>
+<p>Gira el robot con el dedo.</p>
+</body>
+</html>
